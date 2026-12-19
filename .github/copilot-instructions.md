@@ -13,7 +13,7 @@ Construir um aplicativo web para salvar, organizar, pesquisar e acessar links fa
 
 Cada link deverá receber um identificador curto e único, como:
 
-mona-7fk2
+rafa-7fk2
 
 O prefixo deverá ser adaptado à identidade Rafa Favorites.
 
